@@ -1,0 +1,149 @@
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.Parser.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.Framework.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ExcelNumberFormat.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.HashCode.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Extensions.Logging.Abstractions.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Npgsql.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Oracle.ManagedDataAccess.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\RBush.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\SixLabors.Fonts.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Buffers.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Collections.Immutable.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Diagnostics.DiagnosticSource.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Formats.Asn1.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Memory.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Numerics.Vectors.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Encodings.Web.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Json.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Channels.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.ValueTuple.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.AssemblyReference.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.SuggestedBindingRedirects.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfoInputs.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfo.cs
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.CoreCompileInputs.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFi.8FDE3C74.Up2Date
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.Parser.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.Framework.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ExcelNumberFormat.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.HashCode.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Extensions.Logging.Abstractions.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Npgsql.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Oracle.ManagedDataAccess.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\RBush.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\SixLabors.Fonts.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Buffers.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Collections.Immutable.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Diagnostics.DiagnosticSource.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Formats.Asn1.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Memory.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Numerics.Vectors.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Encodings.Web.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Json.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Channels.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.ValueTuple.dll
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.AssemblyReference.cache
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.SuggestedBindingRedirects.cache
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfoInputs.cache
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfo.cs
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.CoreCompileInputs.cache
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFi.8FDE3C74.Up2Date
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\BK AP code\AFTER csv file changed\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ClosedXML.Parser.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.Framework.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\ExcelNumberFormat.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.HashCode.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Microsoft.Extensions.Logging.Abstractions.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Npgsql.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\Oracle.ManagedDataAccess.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\RBush.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\SixLabors.Fonts.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Buffers.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Collections.Immutable.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Diagnostics.DiagnosticSource.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Formats.Asn1.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Memory.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Numerics.Vectors.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Encodings.Web.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Text.Json.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Channels.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net48\System.ValueTuple.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.AssemblyReference.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.SuggestedBindingRedirects.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfoInputs.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfo.cs
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.CoreCompileInputs.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFi.8FDE3C74.Up2Date
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\ClosedXML.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\ClosedXML.Parser.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\DocumentFormat.OpenXml.Framework.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\ExcelNumberFormat.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.AsyncInterfaces.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\Microsoft.Bcl.HashCode.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\Microsoft.Extensions.Logging.Abstractions.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\Npgsql.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\Oracle.ManagedDataAccess.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\RBush.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\SixLabors.Fonts.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Buffers.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Collections.Immutable.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Diagnostics.DiagnosticSource.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Formats.Asn1.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Memory.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Numerics.Vectors.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Runtime.CompilerServices.Unsafe.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Text.Encodings.Web.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Text.Json.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Threading.Channels.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.Threading.Tasks.Extensions.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\bin\Debug\net48\System.ValueTuple.dll
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.AssemblyReference.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.SuggestedBindingRedirects.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe.config
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfoInputs.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.AssemblyInfo.cs
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.csproj.CoreCompileInputs.cache
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFi.8FDE3C74.Up2Date
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.exe
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.pdb
+D:\AP\C# Project\AP Feed Real Code\APFeedFileGeneratorApp-Preprod\APFeedFileGenerator\obj\Debug\net48\APFeedFileGenerator.sourcelink.json

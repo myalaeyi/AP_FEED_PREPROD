@@ -1,0 +1,17 @@
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\APFeedFileGenerator.exe
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\APFeedFileGenerator.deps.json
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\APFeedFileGenerator.runtimeconfig.json
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\APFeedFileGenerator.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\APFeedFileGenerator.pdb
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.csproj.AssemblyReference.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.AssemblyInfoInputs.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.AssemblyInfo.cs
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.csproj.CoreCompileInputs.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFi.8FDE3C74.Up2Date
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\refint\APFeedFileGenerator.dll
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.pdb
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\APFeedFileGenerator.genruntimeconfig.cache
+D:\AP\C# Project\APFeedFileGeneratorApp\APFeedFileGenerator\obj\Debug\net8.0\ref\APFeedFileGenerator.dll
